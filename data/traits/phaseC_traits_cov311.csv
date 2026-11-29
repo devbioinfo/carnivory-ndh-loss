@@ -13,7 +13,7 @@ Ferocactus_setispinus,Caryophyllales,Cactaceae,MW553071.1,autotrophic,0,0,lost,-
 Kroenleinia_grusonii,Caryophyllales,Cactaceae,MW553048.1,autotrophic,0,2,lost,-PPPF-F----,GenBank plastome,1,1,0,0,0
 Leuchtenbergia_principis,Caryophyllales,Cactaceae,MW553057.1,autotrophic,0,0,lost,-P-PP-P----,GenBank plastome,1,1,0,0,0
 Leuenbergeria_portulacifolia,Caryophyllales,Cactaceae,OR835155.1,autotrophic,0,11,intact,FFFFFFFFFFF,GenBank plastome,0,0,0,0,0
-Dioncophyllum_thollonii,Caryophyllales,Dioncophyllaceae,NC_041276.1,autotrophic,0,10,lost,FPFFFFFFFFF,GenBank plastome,0,0,0,0,0
+Dioncophyllum_thollonii,Caryophyllales,Dioncophyllaceae,NC_041276.1,autotrophic,0,10,intact,FPFFFFFFFFF,GenBank plastome,0,0,0,0,0
 Habropetalum_dawei,Caryophyllales,Dioncophyllaceae,NC_084188.1,autotrophic,0,11,intact,FFFFFFFFFFF,GenBank plastome,0,0,0,0,0
 Triphyophyllum_peltatum,Caryophyllales,Dioncophyllaceae,NC_069067.1,carnivorous,1,11,intact,FFFFFFFFFFF,GenBank plastome,0,0,0,0,0
 Aldrovanda_vesiculosa,Caryophyllales,Droseraceae,NC_035416.1,carnivorous,1,0,lost,-P---------,GenBank plastome,0,0,1,1,0
@@ -43,7 +43,7 @@ Bistorta_ochotensis,Caryophyllales,Polygonaceae,NC_082240.1,autotrophic,0,11,int
 Calligonum_klementzii,Caryophyllales,Polygonaceae,NC_049148.1,autotrophic,0,11,intact,FFFFFFFFFFF,GenBank plastome,0,0,0,0,0
 Coccoloba_uvifera,Caryophyllales,Polygonaceae,NC_068873.1,autotrophic,0,11,intact,FFFFFFFFFFF,GenBank plastome,0,0,0,0,0
 Eriogonum_grande,Caryophyllales,Polygonaceae,PZ939701.1,autotrophic,0,11,intact,FFFFFFFFFFF,GenBank plastome,0,0,0,0,0
-Fagopyrum_esculentum,Caryophyllales,Polygonaceae,NC_064334.1,autotrophic,0,10,lost,FFFPFFFFFFF,GenBank plastome,0,0,0,0,0
+Fagopyrum_esculentum,Caryophyllales,Polygonaceae,NC_064334.1,autotrophic,0,10,intact,FFFPFFFFFFF,GenBank plastome,0,0,0,0,0
 Fallopia_aubertii,Caryophyllales,Polygonaceae,NC_068872.1,autotrophic,0,11,intact,FFFFFFFFFFF,GenBank plastome,0,0,0,0,0
 Knorringia_sibirica,Caryophyllales,Polygonaceae,NC_082248.1,autotrophic,0,11,intact,FFFFFFFFFFF,GenBank plastome,0,0,0,0,0
 Koenigia_forrestii,Caryophyllales,Polygonaceae,NC_066670.1,autotrophic,0,11,intact,FFFFFFFFFFF,GenBank plastome,0,0,0,0,0
@@ -58,7 +58,7 @@ Reaumuria_songarica,Caryophyllales,Tamaricaceae,NC_041273.1,autotrophic,0,11,int
 Reaumuria_trigyna,Caryophyllales,Tamaricaceae,NC_041265.1,autotrophic,0,11,intact,FFFFFFFFFFF,GenBank plastome,0,0,0,0,0
 Tamarix_gracilis,Caryophyllales,Tamaricaceae,NC_084253.1,autotrophic,0,11,intact,FFFFFFFFFFF,GenBank plastome,0,0,0,0,0
 Tamarix_hispida,Caryophyllales,Tamaricaceae,NC_088076.1,autotrophic,0,11,intact,FFFFFFFFFFF,GenBank plastome,0,0,0,0,0
-Actinidia_chrysantha,Ericales,Actinidiaceae,OM949890.1,autotrophic,0,10,lost,FFFFFFFFFFP,GenBank plastome,0,0,0,0,0
+Actinidia_chrysantha,Ericales,Actinidiaceae,OM949890.1,autotrophic,0,10,intact,FFFFFFFFFFP,GenBank plastome,0,0,0,0,0
 Actinidia_suberifolia,Ericales,Actinidiaceae,PQ789263.1,autotrophic,0,11,intact,FFFFFFFFFFF,GenBank plastome,0,0,0,0,0
 Actinidia_tetramera,Ericales,Actinidiaceae,NC_031187.1,autotrophic,0,11,intact,FFFFFFFFFFF,GenBank plastome,0,0,0,0,0
 Clematoclethra_scandens,Ericales,Actinidiaceae,NC_069196.1,autotrophic,0,11,intact,FFFFFFFFFFF,GenBank plastome,0,0,0,0,0
@@ -75,7 +75,7 @@ Arbutus_unedo,Ericales,Ericaceae,JQ067650.2,autotrophic,0,11,intact,FFFFFFFFFFF,
 Enkianthus_cernuus,Ericales,Ericaceae,PP737347.1,autotrophic,0,11,intact,FFFFFFFFFFF,GenBank plastome,0,0,0,0,0
 Enkianthus_nudipes,Ericales,Ericaceae,PP727296.1,autotrophic,0,11,intact,FFFFFFFFFFF,GenBank plastome,0,0,0,0,0
 Enkianthus_sikokianus,Ericales,Ericaceae,PP737350.1,autotrophic,0,11,intact,FFFFFFFFFFF,GenBank plastome,0,0,0,0,0
-Gaultheria_griffithiana,Ericales,Ericaceae,NC_057623.1,autotrophic,0,9,lost,FFFFFFPFFFP,GenBank plastome,0,0,0,0,0
+Gaultheria_griffithiana,Ericales,Ericaceae,NC_057623.1,autotrophic,0,9,intact,FFFFFFPFFFP,GenBank plastome,0,0,0,0,0
 Gaultheria_pyrolifolia,Ericales,Ericaceae,NC_071359.1,autotrophic,0,11,intact,FFFFFFFFFFF,GenBank plastome,0,0,0,0,0
 Gaultheria_sinensis,Ericales,Ericaceae,NC_071358.1,autotrophic,0,11,intact,FFFFFFFFFFF,GenBank plastome,0,0,0,0,0
 Hemitomes_congestum,Ericales,Ericaceae,NC_035581.1,full_mycoheterotroph,0,0,lost,-----------,GenBank plastome,0,0,0,0,0
@@ -154,7 +154,7 @@ Utricularia_nelumbifolia,Lamiales,Lentibulariaceae,OK187468.1,carnivorous,1,0,lo
 Utricularia_neottioides,Lamiales,Lentibulariaceae,OK187469.1,carnivorous,1,3,lost,PFFPPPP-PPF,GenBank plastome,0,0,1,1,0
 Utricularia_nephrophylla,Lamiales,Lentibulariaceae,OK187470.1,carnivorous,1,0,lost,PP-PP--P---,GenBank plastome,0,0,0,1,0
 Utricularia_olivacea,Lamiales,Lentibulariaceae,OK187471.1,carnivorous,1,0,lost,-P-PP-PP-PP,GenBank plastome,0,0,1,1,0
-Utricularia_pubescens,Lamiales,Lentibulariaceae,OK187472.1,carnivorous,1,10,lost,FPFFFFFFFFF,GenBank plastome,0,0,0,0,0
+Utricularia_pubescens,Lamiales,Lentibulariaceae,OK187472.1,carnivorous,1,10,intact,FPFFFFFFFFF,GenBank plastome,0,0,0,0,0
 Utricularia_reniformis,Lamiales,Lentibulariaceae,NC_029719.2,carnivorous,1,0,lost,PP-PP-PPP--,GenBank plastome,0,0,0,1,0
 Utricularia_simulans,Lamiales,Lentibulariaceae,OK187473.1,carnivorous,1,0,lost,PP-PP---PP-,GenBank plastome,0,0,0,0,0
 Utricularia_subulata,Lamiales,Lentibulariaceae,OK187474.1,carnivorous,1,11,intact,FFFFFFFFFFF,GenBank plastome,0,0,0,0,0
@@ -189,8 +189,8 @@ Euphrasia_cisalpina,Lamiales,Orobanchaceae,PZ095197.1,hemiparasitic,0,1,lost,PFP
 Gleadovia_mupinensis,Lamiales,Orobanchaceae,NC_086656.1,holoparasitic,0,0,lost,-P---------,GenBank plastome,0,0,0,0,0
 Lathraea_japonica,Lamiales,Orobanchaceae,NC_086659.1,holoparasitic,0,2,lost,PFPPP-PPF-P,GenBank plastome,0,0,0,0,0
 Lathraea_squamaria,Lamiales,Orobanchaceae,NC_027838.1,holoparasitic,0,2,lost,PPFPFPPPPPP,GenBank plastome,0,0,0,0,0
-Lindenbergia_indica,Lamiales,Orobanchaceae,NC_080204.1,autotrophic,0,10,lost,FFFPFFFFFFF,GenBank plastome,0,0,0,0,0
-Lindenbergia_philippensis,Lamiales,Orobanchaceae,NC_022859.1,autotrophic,0,10,lost,FFFFFFFFFFP,GenBank plastome,0,0,0,0,0
+Lindenbergia_indica,Lamiales,Orobanchaceae,NC_080204.1,autotrophic,0,10,intact,FFFPFFFFFFF,GenBank plastome,0,0,0,0,0
+Lindenbergia_philippensis,Lamiales,Orobanchaceae,NC_022859.1,autotrophic,0,10,intact,FFFFFFFFFFP,GenBank plastome,0,0,0,0,0
 Melampyrum_setaceum,Lamiales,Orobanchaceae,NC_068006.1,hemiparasitic,0,0,lost,-PP-P-----P,GenBank plastome,0,0,0,0,0
 Monochasma_savatieri,Lamiales,Orobanchaceae,PV415187.1,hemiparasitic,0,11,intact,FFFFFFFFFFF,GenBank plastome,0,0,0,0,0
 Orobanche_austrohispanica,Lamiales,Orobanchaceae,NC_031441.1,holoparasitic,0,0,lost,-P----P----,GenBank plastome,0,0,0,0,0
@@ -290,7 +290,7 @@ Styrax_rugosus,Ericales,Styracaceae,NC_065130.1,autotrophic,0,11,intact,FFFFFFFF
 Symplocos_coreana,Ericales,Symplocaceae,NC_058287.1,autotrophic,0,11,intact,FFFFFFFFFFF,GenBank plastome,0,0,0,0,0
 Pentaphylax_euryoides,Ericales,Pentaphylacaceae,NC_035710.1,autotrophic,0,11,intact,FFFFFFFFFFF,GenBank plastome,0,0,0,0,0
 Tofieldia_ulleungensis,Alismatales,Tofieldiaceae,NC_068654.1,autotrophic,0,11,intact,FFFFFFFFFFF,GenBank plastome,0,0,0,1,0
-Tofieldia_coccinea_var_kondoi,Alismatales,Tofieldiaceae,OM678460.1,autotrophic,0,9,lost,FFPPFFFFFFF,GenBank plastome,0,0,0,1,0
+Tofieldia_coccinea_var_kondoi,Alismatales,Tofieldiaceae,OM678460.1,autotrophic,0,9,intact,FFPPFFFFFFF,GenBank plastome,0,0,0,1,0
 Tofieldia_yoshiiana_var_kanwonensis,Alismatales,Tofieldiaceae,OM640091.1,autotrophic,0,11,intact,FFFFFFFFFFF,GenBank plastome,0,0,0,1,0
 Triantha_occidentalis,Alismatales,Tofieldiaceae,TRIOCC_ERR8268345,carnivorous,1,5,lost,FFPPFP-PPFF,"new assembly, read-verified",0,0,0,1,0
 Byblis_gigantea,Lamiales,Byblidaceae,BYBGIG_TX,carnivorous,1,,?,???????????,"transcript-based (ndhC,G,I,J,K intact; others unresolved)",0,0,0,1,0
@@ -306,7 +306,7 @@ Hippuris_montana,Lamiales,Plantaginaceae,NC_072276.1,autotrophic,0,11,intact,FFF
 Trapa_cochinchinensis,Myrtales,Lythraceae,NC_064354.1,autotrophic,0,11,intact,FFFFFFFFFFF,GenBank plastome (aquatic/wetland comparator),0,0,1,1,0
 Myriophyllum_aquaticum,Saxifragales,Haloragaceae,NC_048889.1,autotrophic,0,11,intact,FFFFFFFFFFF,GenBank plastome (aquatic/wetland comparator),0,0,1,1,0
 Menyanthes_trifoliata,Asterales,Menyanthaceae,NC_041436.1,autotrophic,0,11,intact,FFFFFFFFFFF,GenBank plastome (aquatic/wetland comparator),0,0,0,1,0
-Eriocaulon_sp,Poales,Eriocaulaceae,NC_066101.1,autotrophic,0,10,lost,FFFFFFFFFFP,GenBank plastome (aquatic/wetland comparator),0,0,0,1,0
+Eriocaulon_sp,Poales,Eriocaulaceae,NC_066101.1,autotrophic,0,10,intact,FFFFFFFFFFP,GenBank plastome (aquatic/wetland comparator),0,0,0,1,0
 Xyris_pauciflora,Poales,Xyridaceae,NC_061357.1,autotrophic,0,11,intact,FFFFFFFFFFF,GenBank plastome (aquatic/wetland comparator),0,0,0,1,0
 Juncus_effusus,Poales,Juncaceae,NC_059754.1,autotrophic,0,11,intact,FFFFFFFFFFF,GenBank plastome (aquatic/wetland comparator),0,0,0,1,0
 Limnophila_sessiliflora,Lamiales,Plantaginaceae,NC_063679.1,autotrophic,0,11,intact,FFFFFFFFFFF,GenBank plastome (aquatic/wetland comparator),0,0,0,1,0

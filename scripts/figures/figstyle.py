@@ -62,9 +62,9 @@ def light(hexc, f=0.8):
     import matplotlib.colors as mc
     r = np.array(mc.to_rgb(hexc)); return mc.to_hex(r + (1 - r) * f)
 # geological time (ICS International Chronostratigraphic Chart v2024/12; Ma)
-GEO = [('Cretaceous', 'K', 145.0, 66.0, '#7fc64e'), ('Paleogene', 'Pg', 66.0, 23.03, '#fd9a52'),
-       ('Neogene', 'N', 23.03, 2.58, '#ffe619'), ('Quaternary', 'Q', 2.58, 0.0, '#f9f97f')]
-EPOCH = [('Paleocene', 66.0, 56.0), ('Eocene', 56.0, 33.9), ('Oligocene', 33.9, 23.03), ('Miocene', 23.03, 5.333),
+GEO = [('Cretaceous', 'K', 143.1, 66.0, '#7fc64e'), ('Paleogene', 'Pg', 66.0, 23.04, '#fd9a52'),
+       ('Neogene', 'N', 23.04, 2.58, '#ffe619'), ('Quaternary', 'Q', 2.58, 0.0, '#f9f97f')]
+EPOCH = [('Paleocene', 66.0, 56.0), ('Eocene', 56.0, 33.9), ('Oligocene', 33.9, 23.04), ('Miocene', 23.04, 5.333),
          ('Pliocene', 5.333, 2.58)]
 EVENTS = [(66.0, 'K–Pg'), (33.9, 'EOT')]
 def geobands(ax, tmax, axis='x', labels=True, ypos=1.0, alpha_f=0.78, fs=5.4, short_below=12):
@@ -81,3 +81,20 @@ def geobands(ax, tmax, axis='x', labels=True, ypos=1.0, alpha_f=0.78, fs=5.4, sh
     for t, lab in EVENTS:
         if t < tmax: (ax.axvline if axis == 'x' else ax.axhline)(t, color=INK3, lw=0.5, ls=(0, (2, 1.5)), zorder=0.5)
 import numpy as np
+
+# Labels for multi-genus ndh-loss clades (used in Fig. 6a and Extended Data Fig. 7b)
+CLADE_NAMES = {frozenset(['Aldrovanda', 'Dionaea', 'Drosera']): 'Droseraceae',
+               frozenset(['Darlingtonia', 'Heliamphora', 'Sarracenia']): 'Sarraceniaceae',
+               frozenset(['Lathraea', 'Rhinanthus']): 'Rhinanthus + Lathraea'}
+def clade_label(tips):
+    """Readable name for a loss clade: binomial for one tip, genus if one genus, else a clade name."""
+    gen = [t.split('_')[0] for t in tips]
+    if len(tips) == 1:
+        t0 = tips[0].split('_'); return f'{t0[0][0]}. {t0[1]}'
+    g = frozenset(gen)
+    if len(g) == 1: return gen[0]
+    if g in CLADE_NAMES: return CLADE_NAMES[g]
+    if 'Orobanche' in g: return 'Orobanche clade'
+    if 'Monotropa' in g: return 'Monotropoideae'
+    if 'Carnegiea' in g or 'Cereus' in g: return 'Cactaceae clade'
+    return gen[0] + ' clade'

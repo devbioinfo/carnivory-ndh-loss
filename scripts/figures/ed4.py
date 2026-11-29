@@ -34,5 +34,5 @@ for j, sp in enumerate(ordr):
 ax.text(-0.3, -0.6, 'controls present', ha='right', va='top', fontsize=4.5, color=S.INK2)
 ax.set_xlim(-0.2, len(ordr)); ax.set_ylim(-1.5, len(genes) + 1); ax.axis('off')
 for k, (c, l) in enumerate([(CC['present'], 'present (reciprocal best hit)'), (CC['partial'], 'partial / fragment'), (CC['absent'], 'absent (confirmed in genome)'), ('white', 'not assessed')]):
-    ax.add_patch(Rectangle((k * 5.5, -3.2), 0.7, 0.7, fc=c, ec=S.INK3, lw=0.2, hatch='////' if l == 'not assessed' else None, clip_on=False)); ax.text(k * 5.5 + 0.9, -2.85, l, fontsize=5, va='center')
+    ax.add_patch(Rectangle(([0, 8.5, 15.5, 25.5][k], -3.2), 0.7, 0.7, fc=c, ec=S.INK3, lw=0.2, hatch='////' if l == 'not assessed' else None, clip_on=False)); ax.text([0, 8.5, 15.5, 25.5][k] + 0.9, -2.85, l, fontsize=5, va='center')
 S.save(fig, 'ed/ED5_nuclear_matrix'); print('ok', len(ordr), set(r['call'] for r in M))

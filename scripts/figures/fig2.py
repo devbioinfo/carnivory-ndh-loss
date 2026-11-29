@@ -119,7 +119,7 @@ for k, (x0, x1) in enumerate(regions):
         axg.text(0.0, -0.42, 'Top: read depth (dashed, 160×). Bottom: CDS on + / − strands;\ngrey shading: read-confirmed ndh lesions; bold: functional genes.', transform=axg.transAxes, fontsize=6.2, color=S.INK2, va='top')
     axg.tick_params(axis='x', labelsize=5.8)
 md = np.median([float(r['mean_depth']) for r in supp.values() if r['gene'] in ('ndhC','ndhD','ndhF','ndhH','ndhI','ndhA','ndhE','ndhJ','ndhK')])
-fig.axes[1].text(0.0, 1.08, f'Triantha occidentalis (new assembly, 154.9 kb): lesions in 6 of 11 ndh\ngenes; median depth {md:.0f}× at ndh loci; no site with <80% read agreement', transform=fig.axes[1].transAxes, fontsize=5.6, color=S.INK2, va='bottom')
+fig.axes[1].text(0.0, 1.08, f'Triantha occidentalis (new assembly, 154.9 kb): lesions in 6 of 11 ndh\ngenes; median depth {md:.0f}× at ndh loci; no site in a lesioned gene with <80% read agreement', transform=fig.axes[1].transAxes, fontsize=5.6, color=S.INK2, va='bottom')
 
 # ---- C: Roridula ------------------------------------------------------------------------------
 gsc = gs[1, 1].subgridspec(1, 2, width_ratios=[1.25, 1], wspace=0.45)

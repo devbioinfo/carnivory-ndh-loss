@@ -75,7 +75,7 @@ for k, (col, lab) in enumerate([(LIN, 'Linear electron flow'), (PGRC, 'PGR5/PGRL
     xx = [1, 26, 64][k]; ax.add_patch(FancyArrowPatch((xx, ly), (xx + 4.5, ly), arrowstyle='-|>', mutation_scale=5, lw=1.3, color=col)); ax.text(xx + 5.5, ly, lab, fontsize=5.0, va='center')
 ax.add_patch(FancyBboxPatch((0.6, -11.2), 70, 6.2, boxstyle='round,pad=0,rounding_size=0.8', fc='white', ec=S.GRID, lw=0.5, zorder=8))
 ax.text(1.4, -8.1, r'Linear flow: ATP/NADPH = $\frac{3\ \mathrm{H^+/e^-}\times 2}{14/3\ \mathrm{H^+/ATP}}\approx$ 1.29; Calvin–Benson cycle needs 1.5.' + '\n' + 'Cyclic flow makes up the deficit: PGR5 route 2 H$^+$/e$^-$, NDH route 4 H$^+$/e$^-$.', fontsize=4.6, va='center', zorder=9, linespacing=1.35)
-ax.text(100, 57.5, 'Established biochemistry (Kramer & Evans 2011; Shikanai 2016; Strand et al. 2017); shapes schematic', fontsize=4.6, color=S.INK3, ha='right', style='italic')
+ax.text(100, 57.5, 'Shapes schematic', fontsize=4.6, color=S.INK3, ha='right', style='italic')
 
 # ---- B: plastid–nuclear concordance ------------------------------------------------------------
 ax = fig.add_subplot(gs[1, 0]); S.panel(ax, 'b', x=0.0, y=1.0)
@@ -148,7 +148,7 @@ for j in range(11): ax.add_patch(Rectangle((78.3 + j * 1.7, 46.2), 1.4, 3.2, fc=
 ax.text(87.5, 44.2, 'rate ×21 (Fig. 3)', fontsize=4.2, ha='center', color=S.INK2)
 box(76, 25, 23, 13, '', ec=NDHC, fc='white')
 ax.text(87.5, 34.6, '2  Nuclear NDH loss', fontsize=4.9, ha='center', fontweight='bold', color=NDHC)
-ax.text(87.5, 29.0, 'follows plastid loss (P = 2.3 × 10$^{-5}$)\nDrosophyllum: plastid decayed,\nnuclear kept', fontsize=4.2, ha='center', va='center', color=S.INK2, linespacing=1.2)
+ax.text(87.5, 29.0, 'concordant with plastid loss\n(P = 2.3 × 10$^{-5}$); Drosophyllum:\nplastid decayed, nuclear kept', fontsize=4.2, ha='center', va='center', color=S.INK2, linespacing=1.2)
 box(76, 6, 23, 14, '', ec=PGRC, fc='#eef7f1')
 ax.text(87.5, 16.7, '3  PGR5 route kept', fontsize=4.9, ha='center', fontweight='bold', color=PGRC)
 ax.text(87.5, 11.2, 'PGR5: all 22 genomes;\nPGRL1: all carnivores.\nCompensation: hypothesis', fontsize=4.2, ha='center', va='center', color=S.INK2, linespacing=1.2)

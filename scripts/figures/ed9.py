@@ -49,7 +49,7 @@ for k in cal:
     ax.annotate(re.search(r'C\d',k).group(),(x,y),xytext=(4,-6),textcoords='offset points',fontsize=5.5)
 ax.set_xscale('log');ax.set_yscale('log');ax.set_xlim(2,160);ax.set_ylim(2,160)
 ax.set_xlabel('Node age, ILN clock (Ma)');ax.set_ylabel('Node age, GBM clock (Ma)')
-ax.text(0.97,0.30,'GBM preferred: log BF = 48.8 ± 0.8\n(stepping-stone, 8 β points)\nYoung uncalibrated nodes older under\nGBM; calibrated nodes stable',transform=ax.transAxes,va='top',ha='right',fontsize=5.6)
+ax.text(0.97,0.30,'GBM preferred: log BF = 48.8 ± 0.8\n(thermodynamic integration,\n8 Gauss–Legendre β points)\nYoung uncalibrated nodes older under\nGBM; calibrated nodes stable',transform=ax.transAxes,va='top',ha='right',fontsize=5.6)
 ax.text(0.97,0.04,f'n = {len(xs)} nodes; filled = calibrations',transform=ax.transAxes,ha='right',fontsize=5.4,color=INK2)
 panel(ax,'b',x=-0.3)
 save(fig,'ed/ED9_timescale')

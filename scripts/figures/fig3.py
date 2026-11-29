@@ -86,7 +86,7 @@ for r in timing:
     else: d['nl'] += 1
     if r['carnivory_origin_Ma'] not in ('NA', '') and r['first_ndh_loss_Ma'] not in ('NA', ''):
         d.setdefault('after', []).append(float(r['first_ndh_loss_Ma']) < float(r['carnivory_origin_Ma']))
-order = ['Lentibulariaceae', 'Caryophyllales_carnivores', 'Sarraceniaceae', 'Cephalotus', 'Roridula', 'Byblis', 'Triantha', 'Brocchinia']
+order = ['Lentibulariaceae', 'Caryophyllales_carnivores', 'Sarraceniaceae', 'Cephalotus', 'Roridula', 'Triantha', 'Brocchinia']  # Byblis omitted: ndh state unresolved
 name = {'Caryophyllales_carnivores': 'Carnivorous Caryophyllales', 'Brocchinia': 'Brocchinia (carnivorous)'}
 for k, L in enumerate(order):
     d = lin[L]; y = len(order) - 1 - k

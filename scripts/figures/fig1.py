@@ -103,7 +103,7 @@ for bi, (tt, items) in enumerate(blocks):
         if col is None: fig.add_artist(plt.Line2D([cx0, cx0 + 0.014], [cy + 0.005] * 2, color=S.LOSS, lw=1.8, transform=fig.transFigure))
         else: fig.patches.append(FancyBboxPatch((cx0, cy), 0.014, 0.01, boxstyle='square,pad=0', fc=col, ec=S.INK3 if col == S.GS['-'] else 'none', lw=0.3, transform=fig.transFigure))
         fig.text(cx0 + 0.019, cy + 0.005, lab, fontsize=6.5, va='center')
-fig.text(lx, ly - 0.075, 'Rings, inner to outer: strategy; CAM; aquatic; ndhA (inner) to ndhK (outer).\nDashed rings: 100 Ma, K–Pg (66.0 Ma), EOT (33.9 Ma). Periods: ICS 2024.\nNo Jurassic band: root (137.9 Ma) is younger than the Jurassic–Cretaceous boundary (145.0 Ma).',
+fig.text(lx, ly - 0.075, 'Rings, inner to outer: strategy; CAM; aquatic; ndhA (inner) to ndhK (outer).\nDashed rings: 100 Ma, K–Pg (66.0 Ma), EOT (33.9 Ma). Periods: ICS 2024.\nNo Jurassic band: root (137.9 Ma) is younger than the Jurassic–Cretaceous boundary (143.1 Ma).',
          fontsize=6, color=S.INK2, va='top', linespacing=1.3)
 
 # ---- c: topology scenarios ------------------------------------------------------------------------

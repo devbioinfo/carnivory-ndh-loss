@@ -73,7 +73,7 @@ ax.set_xlabel('Odds ratio of ndh loss (95% CI)'); ax.set_ylim(-0.6, 5.3)
 ax.xaxis.grid(True, color='white', lw=0.5); ax.set_axisbelow(True)
 mods = {r['model']: float(r['dAIC']) for r in csv.DictReader(open(D + 'conf311_GBM_phyloglm_models.csv'))}
 ax.set_title(r'logit $P(\mathrm{loss}_i)=\mathbf{x}_i^{\top}\boldsymbol{\beta}$, phylogenetic logistic regression', loc='left', fontsize=6.3, color=S.INK2)
-ax.text(-2.4, 4.85, f"Dropping carnivory: ΔAIC = +{mods['no_carnivory']:.1f};  habitat + CAM only: +{mods['habitat_only']:.1f}", fontsize=5.8, color=S.INK)
+ax.text(-2.4, 5.0, f"Dropping carnivory: ΔAIC = +{mods['no_carnivory']:.1f}\nHabitat + CAM only: ΔAIC = +{mods['habitat_only']:.1f}", fontsize=5.8, color=S.INK, va='top', linespacing=1.25)
 
 # ---- D: dating sensitivity ---------------------------------------------------------------------
 ax = fig.add_subplot(gs[1, 1]); S.panel(ax, 'd', x=-0.42)

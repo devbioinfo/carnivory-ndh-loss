@@ -21,8 +21,8 @@ ax = fig.add_subplot(gs[1]); S.panel(ax, 'b', x=-0.45)
 L = json.load(open(D + 'loss_clades.json')); L.sort(key=lambda r: (['carnivorous', 'parasitic', 'mycoheterotrophic', 'CAM', 'aquatic', 'autotrophic'].index(r[0]), -r[2]))
 for i, (nut, k, p, tl) in enumerate(L):
     y = len(L) - 1 - i; col = S.C.get(nut, S.INK3) if nut in ('carnivorous', 'parasitic', 'mycoheterotrophic') else S.INK3
-    ax.barh(y, p, height=0.7, color=col, lw=0); t0 = tl[0].replace('_', ' ').split()
-    ax.text(-0.02, y, (t0[0] if k > 1 else f'{t0[0][0]}. {t0[1]}') + (f' ({k})' if k > 1 else '') + ('' if nut in ('carnivorous', 'parasitic', 'mycoheterotrophic', 'autotrophic') else f' [{nut}]'), ha='right', va='center', fontsize=5.0, style='italic')
+    ax.barh(y, p, height=0.7, color=col, lw=0); 
+    ax.text(-0.02, y, S.clade_label(tl) + (f' ({k})' if k > 1 else '') + ('' if nut in ('carnivorous', 'parasitic', 'mycoheterotrophic', 'autotrophic') else f' [{nut}]'), ha='right', va='center', fontsize=5.0, style='italic')
     ax.text(p + 0.01, y, f'{p:.2f}', va='center', fontsize=4.8, color=S.INK2)
 ax.set_yticks([]); ax.spines['left'].set_visible(False); ax.set_xlim(0, 1.12); ax.axvline(0.5, color=S.INK3, lw=0.5, ls=(0, (2, 1.5)))
 ax.set_xlabel('Posterior frequency of the loss event'); ax.set_ylim(-0.6, len(L) - 0.4)
