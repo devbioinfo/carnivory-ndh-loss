@@ -86,11 +86,15 @@ for r in timing:
     else: d['nl'] += 1
     if r['carnivory_origin_Ma'] not in ('NA', '') and r['first_ndh_loss_Ma'] not in ('NA', ''):
         d.setdefault('after', []).append(float(r['first_ndh_loss_Ma']) < float(r['carnivory_origin_Ma']))
-order = ['Lentibulariaceae', 'Caryophyllales_carnivores', 'Sarraceniaceae', 'Cephalotus', 'Roridula', 'Triantha', 'Brocchinia']  # Byblis omitted: ndh state unresolved
+order = ['Lentibulariaceae', 'Caryophyllales_carnivores', 'Sarraceniaceae', 'Cephalotus', 'Roridula', 'Byblis', 'Triantha', 'Brocchinia']  # Byblis shown as undetermined (transcriptome only)
 name = {'Caryophyllales_carnivores': 'Carnivorous Caryophyllales', 'Brocchinia': 'Brocchinia (carnivorous)'}
 for k, L in enumerate(order):
     d = lin[L]; y = len(order) - 1 - k
+    undet = (L == 'Byblis')
+    if undet:
+        ax.axhspan(y - 0.45, y + 0.45, color='#efefef', lw=0, zorder=1.2)
     for vals, col, dy, mk in [(d['c'], S.C['carnivorous'], 0.15, 'o'), (d['l'], S.INK, -0.15, 's')]:
+        if undet and mk == 's': continue
         if len(vals) < 0.2 * d['n']: continue
         q = np.percentile(vals, [2.5, 50, 97.5])
         ax.plot([q[0], q[2]], [y + dy] * 2, color=col, lw=3.2, alpha=0.22, solid_capstyle='butt', zorder=2)
@@ -99,24 +103,26 @@ for k, L in enumerate(order):
     lab = name.get(L, L); it = L in ('Cephalotus', 'Roridula', 'Byblis', 'Triantha')
     import matplotlib.transforms as mtr
     ax.text(-0.25, y, lab, ha='right', va='center', fontsize=6.3, style='italic' if it else 'normal', transform=mtr.blended_transform_factory(ax.transAxes, ax.transData))
-    after = d.get('after', [])
+    after = [] if undet else d.get('after', [])
     if after and np.mean(after) >= 0.95:
         ax.annotate('', xy=(d['med']['s'], y - 0.15), xytext=(d['med']['o'], y + 0.15), arrowprops=dict(arrowstyle='-|>', lw=0.8, color=S.INK, mutation_scale=6, shrinkA=2, shrinkB=2), zorder=5)
     txt = 'no loss' if d['nl'] / d['n'] > 0.8 else f"P(after) = {np.mean(after):.2f}" if after else ''
     pa = np.mean(after) if after else None
-    txt = 'no loss' if d['nl'] / d['n'] > 0.8 else (f'{pa:.2f} after' if pa >= 0.95 else f'{pa:.2f} unresolved') if pa is not None else ''
+    txt = 'no loss' if d['nl'] / d['n'] > 0.8 else (f'{pa:.2f} after' if pa >= 0.95 else f'{np.floor(pa*100+0.5+1e-9)/100:.2f} unresolved') if pa is not None else ''
+    if undet: txt = 'ndh state\nundetermined*'
     ax.text(-2, y, txt, ha='left', va='center', fontsize=5.6,
             color=S.INK if (pa is not None and pa >= 0.95) else S.INK2, fontweight='bold' if (pa is not None and pa >= 0.95) else 'normal')
     ikind = {'Lentibulariaceae': ['bladderwort'], 'Caryophyllales_carnivores': ['sundew', 'nepenthes'], 'Sarraceniaceae': ['trumpet'], 'Cephalotus': ['cephalotus'],
              'Roridula': ['roridula'], 'Byblis': ['byblis'], 'Triantha': ['triantha'], 'Brocchinia': ['tank']}[L]
     for m_, kk in enumerate(ikind):
-        I.icon_in(ax, kk, [-0.075 - m_ * 0.07, (y + 0.7) / (len(order) + 0.4) - 0.05, 0.065, 0.1], S.C['carnivorous'])
+        I.icon_in(ax, kk, [-0.075 - m_ * 0.07, (y + 0.7) / (len(order) + 0.4) - 0.05, 0.065, 0.1], S.INK3 if undet else S.C['carnivorous'])
 ax.set_xlim(140, 0); ax.set_ylim(-0.7, len(order) - 0.3); ax.set_yticks([]); ax.spines['left'].set_visible(False)
 S.geobands(ax, 140, labels=False, alpha_f=0.88)
 ax.set_xlabel('Age (Ma)')
 ax.text(-2, len(order) - 0.45, 'P(loss after carnivory)', fontsize=5.4, color=S.INK2, ha='left')
 ax.plot([], [], 'o-', color=S.C['carnivorous'], ms=3.5, lw=1, label='Origin of carnivory'); ax.plot([], [], 's-', color=S.INK, ms=3.5, lw=1, label='First ndh loss')
 ax.legend(loc='upper left', bbox_to_anchor=(0.0, 1.13), ncol=2, handlelength=1.6)
+ax.text(0.0, -0.2, '*Byblis: plastid transcripts only; no loss drawn and excluded from P(loss after carnivory).', transform=ax.transAxes, fontsize=5.0, color=S.INK2, ha='left', va='top')
 
 # ---- D: Pagel dependent model ------------------------------------------------------------------
 ax = fig.add_subplot(gs[1, 1]); S.panel(ax, 'd', x=-0.04)
