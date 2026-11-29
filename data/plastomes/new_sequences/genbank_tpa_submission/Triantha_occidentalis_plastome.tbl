@@ -1,0 +1,400 @@
+>Feature TRIOCC_plastome
+105737	105836	assembly_gap
+			estimated_length	unknown
+			gap_type	within scaffold
+			linkage_evidence	unspecified
+455	1819	gene
+			gene	accD
+455	1819	CDS
+			product	acetyl-CoA carboxylase carboxyltransferase beta subunit
+			gene	accD
+151106	152629	gene
+			gene	atpA
+151106	152629	CDS
+			product	ATP synthase CF1 alpha subunit
+			gene	atpA
+108746	110242	gene
+			gene	atpB
+108746	110242	CDS
+			product	ATP synthase CF1 beta subunit
+			gene	atpB
+110239	110643	gene
+			gene	atpE
+110239	110643	CDS
+			product	ATP synthase CF1 epsilon subunit
+			gene	atpE
+149684	151024	gene
+			gene	atpF
+149684	149828	CDS
+150615	151024
+			product	ATP synthase CF0 B subunit
+			gene	atpF
+149266	149511	gene
+			gene	atpH
+149266	149511	CDS
+			product	ATP synthase CF0 C subunit
+			gene	atpH
+147698	148441	gene
+			gene	atpI
+147698	148441	CDS
+			product	ATP synthase CF0 A subunit
+			gene	atpI
+57808	58779	gene
+			gene	ccsA
+57808	58779	CDS
+			product	cytochrome c heme attachment protein
+			gene	ccsA
+3371	4060	gene
+			gene	cemA
+3371	4060	CDS
+			product	envelope membrane protein
+			gene	cemA
+14415	12319	gene
+			gene	clpP
+14415	14345	CDS
+13562	13271
+12564	12319
+			product	ATP-dependent Clp protease proteolytic subunit
+			gene	clpP
+22629	22396	gene
+			gene	infA
+22629	22396	CDS
+			product	translation initiation factor 1
+			gene	infA
+100981	99443	gene
+			gene	matK
+100981	99443	CDS
+			product	maturase K
+			gene	matK
+64398	63207	gene
+			gene	ndhA
+64398	63829	CDS
+62966	63207
+			product	NADH-plastoquinone oxidoreductase subunit 1
+			gene	ndhA
+39989	37757	gene
+			gene	ndhB
+39989	39213	CDS
+38512	37757
+			product	NADH-plastoquinone oxidoreductase subunit 2
+			gene	ndhB
+112923	113021	gene
+			gene	ndhC
+			pseudogene	unprocessed
+			note	pseudogene: frameshift, premature stop codon or truncated open reading frame; read-confirmed
+60514	60497	gene
+			gene	ndhD
+			pseudogene	unprocessed
+			note	pseudogene: frameshift, premature stop codon or truncated open reading frame; read-confirmed
+61597	61292	gene
+			gene	ndhE
+61597	61292	CDS
+			product	NADH-plastoquinone oxidoreductase subunit 4L
+			gene	ndhE
+56231	56217	gene
+			gene	ndhF
+			pseudogene	unprocessed
+			note	pseudogene: frameshift, premature stop codon or truncated open reading frame; read-confirmed
+65588	65274	gene
+			gene	ndhH
+			pseudogene	unprocessed
+			note	pseudogene: frameshift, premature stop codon or truncated open reading frame; read-confirmed
+62329	62021	gene
+			gene	ndhI
+			pseudogene	unprocessed
+			note	pseudogene: frameshift, premature stop codon or truncated open reading frame; read-confirmed
+114131	114607	gene
+			gene	ndhJ
+114131	114607	CDS
+			product	NADH-plastoquinone oxidoreductase subunit J
+			gene	ndhJ
+113271	114017	gene
+			gene	ndhK
+113271	114017	CDS
+			product	NADH-plastoquinone oxidoreductase subunit K
+			gene	ndhK
+4286	5248	gene
+			gene	petA
+4286	5248	CDS
+			product	cytochrome f
+			gene	petA
+8402	8515	gene
+			gene	petG
+8402	8515	CDS
+			product	cytochrome b6/f complex subunit V
+			gene	petG
+8142	8243	gene
+			gene	petL
+8142	8243	CDS
+			product	cytochrome b6/f complex subunit VI
+			gene	petL
+134155	134066	gene
+			gene	petN
+134155	134066	CDS
+			product	cytochrome b6/f complex subunit VIII
+			gene	petN
+121203	123455	gene
+			gene	psaA
+121203	123455	CDS
+			product	photosystem I P700 chlorophyll a apoprotein A1
+			gene	psaA
+123481	125685	gene
+			gene	psaB
+123481	125685	CDS
+			product	photosystem I P700 chlorophyll a apoprotein A2
+			gene	psaB
+60875	60630	gene
+			gene	psaC
+60875	60630	CDS
+			product	photosystem I subunit VII
+			gene	psaC
+2338	2448	gene
+			gene	psaI
+2338	2448	CDS
+			product	photosystem I subunit VIII
+			gene	psaI
+9326	9445	gene
+			gene	psaJ
+9326	9445	CDS
+			product	photosystem I subunit IX
+			gene	psaJ
+98931	97870	gene
+			gene	psbA
+98931	97870	CDS
+			product	photosystem II protein D1
+			gene	psbA
+14874	16400	gene
+			gene	psbB
+14874	16400	CDS
+			product	photosystem II CP47 chlorophyll apoprotein
+			gene	psbB
+129349	127964	gene
+			gene	psbC
+129349	127964	CDS
+			product	photosystem II CP43 chlorophyll apoprotein
+			gene	psbC
+130394	129333	gene
+			gene	psbD
+130394	129333	CDS
+			product	photosystem II protein D2
+			gene	psbD
+7185	6934	gene
+			gene	psbE
+7185	6934	CDS
+			product	cytochrome b559 alpha subunit
+			gene	psbE
+6923	6804	gene
+			gene	psbF
+6923	6804	CDS
+			product	cytochrome b559 beta subunit
+			gene	psbF
+16920	17141	gene
+			gene	psbH
+16920	17141	CDS
+			product	photosystem II protein H
+			gene	psbH
+105460	105570	gene
+			gene	psbI
+105460	105570	CDS
+			product	photosystem II protein I
+			gene	psbI
+6539	6417	gene
+			gene	psbJ
+6539	6417	CDS
+			product	photosystem II protein J
+			gene	psbJ
+104801	104986	gene
+			gene	psbK
+104801	104986	CDS
+			product	photosystem II protein K
+			gene	psbK
+6781	6665	gene
+			gene	psbL
+6781	6665	CDS
+			product	photosystem II protein L
+			gene	psbL
+133426	133530	gene
+			gene	psbM
+133426	133530	CDS
+			product	photosystem II protein M
+			gene	psbM
+16811	16680	gene
+			gene	psbN
+16811	16680	CDS
+			product	photosystem II protein N
+			gene	psbN
+16508	16615	gene
+			gene	psbT
+16508	16615	CDS
+			product	photosystem II protein T
+			gene	psbT
+127313	127125	gene
+			gene	psbZ
+127313	127125	CDS
+			product	photosystem II protein Z
+			gene	psbZ
+107973	106525	gene
+			gene	rbcL
+107973	106525	CDS
+			product	ribulose-1,5-bisphosphate carboxylase/oxygenase large subunit
+			gene	rbcL
+23688	23320	gene
+			gene	rpl14
+23688	23320	CDS
+			product	ribosomal protein L14
+			gene	rpl14
+28486	26999	gene
+			gene	rpl2
+28486	28096	CDS
+27429	26999
+			product	ribosomal protein L2
+			gene	rpl2
+11281	10919	gene
+			gene	rpl20
+11281	10919	CDS
+			product	ribosomal protein L20
+			gene	rpl20
+26582	26205	gene
+			gene	rpl22
+26582	26205	CDS
+			product	ribosomal protein L22
+			gene	rpl22
+28786	28505	gene
+			gene	rpl23
+28786	28505	CDS
+			product	ribosomal protein L23
+			gene	rpl23
+56758	56931	gene
+			gene	rpl32
+56758	56931	CDS
+			product	ribosomal protein L32
+			gene	rpl32
+9913	10113	gene
+			gene	rpl33
+9913	10113	CDS
+			product	ribosomal protein L33
+			gene	rpl33
+22286	22173	gene
+			gene	rpl36
+22286	22173	CDS
+			product	ribosomal protein L36
+			gene	rpl36
+21543	20524	gene
+			gene	rpoA
+21543	20524	CDS
+			product	RNA polymerase alpha subunit
+			gene	rpoA
+136133	139345	gene
+			gene	rpoB
+136133	139345	CDS
+			product	RNA polymerase beta subunit
+			gene	rpoB
+139372	142186	gene
+			gene	rpoC1
+139372	139803	CDS
+140570	142186
+			product	RNA polymerase beta' subunit
+			gene	rpoC1
+142355	146476	gene
+			gene	rpoC2
+142355	146476	CDS
+			product	RNA polymerase beta'' subunit
+			gene	rpoC2
+22040	21624	gene
+			gene	rps11
+22040	21624	CDS
+			product	ribosomal protein S11
+			gene	rps11
+125836	126138	gene
+			gene	rps14
+125836	126138	CDS
+			product	ribosomal protein S14
+			gene	rps14
+65970	65698	gene
+			gene	rps15
+65970	65698	CDS
+			product	ribosomal protein S15
+			gene	rps15
+103722	102591	gene
+			gene	rps16
+103722	103683	CDS
+102811	102591
+			product	ribosomal protein S16
+			gene	rps16
+10356	10661	gene
+			gene	rps18
+10356	10661	CDS
+			product	ribosomal protein S18
+			gene	rps18
+26913	26635	gene
+			gene	rps19
+26913	26635	CDS
+			product	ribosomal protein S19
+			gene	rps19
+146746	147456	gene
+			gene	rps2
+146746	147456	CDS
+			product	ribosomal protein S2
+			gene	rps2
+26098	25442	gene
+			gene	rps3
+26098	25442	CDS
+			product	ribosomal protein S3
+			gene	rps3
+117362	117967	gene
+			gene	rps4
+117362	117967	CDS
+			product	ribosomal protein S4
+			gene	rps4
+40780	40313	gene
+			gene	rps7
+40780	40313	CDS
+			product	ribosomal protein S7
+			gene	rps7
+23145	22747	gene
+			gene	rps8
+23145	22747	CDS
+			product	ribosomal protein S8
+			gene	rps8
+43846	45336	gene
+			gene	rrn16
+43846	45336	rRNA
+			product	16S ribosomal RNA
+			gene	rrn16
+47734	50543	gene
+			gene	rrn23
+47734	50543	rRNA
+			product	23S ribosomal RNA
+			gene	rrn23
+50642	50744	gene
+			gene	rrn4.5
+50642	50744	rRNA
+			product	4.5S ribosomal RNA
+			gene	rrn4.5
+50982	51102	gene
+			gene	rrn5
+50982	51102	rRNA
+			product	5S ribosomal RNA
+			gene	rrn5
+72027	66355	gene
+			gene	ycf1
+72027	66355	CDS
+			product	hypothetical chloroplast RF19
+			gene	ycf1
+29109	36032	gene
+			gene	ycf2
+29109	36032	CDS
+			product	hypothetical chloroplast RF21
+			gene	ycf2
+118654	120588	gene
+			gene	ycf3
+118654	118777	CDS
+119504	119733
+120436	120588
+			product	photosystem I assembly protein Ycf3
+			gene	ycf3
+2808	3362	gene
+			gene	ycf4
+2808	3362	CDS
+			product	photosystem I assembly protein Ycf4
+			gene	ycf4
