@@ -1,6 +1,6 @@
 # Carnivory and hemiparasitism converge on rapid loss of chloroplast NDH genes
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24332016.svg)](https://doi.org/10.5281/zenodo.24332016)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24664890.svg)](https://doi.org/10.5281/zenodo.24664890)
 
 Code, data and results for:
 
@@ -48,6 +48,6 @@ Code: MIT licence (`LICENSE`). Data, results and figures: Creative Commons Attri
 
 Please cite the archived release:
 
-> Konhar, R. & Biswal, D. K. (2026). *Carnivory and hemiparasitism converge on rapid loss of chloroplast NDH genes: code, data and results* (v1.0.2). Zenodo. https://doi.org/10.5281/zenodo.24332016
+> Konhar, R. & Biswal, D. K. (2026). *Carnivory and hemiparasitism converge on rapid loss of chloroplast NDH genes: code, data and results* (v1.0.2). Zenodo. https://doi.org/10.5281/zenodo.24664890
 
 See also `CITATION.cff` (GitHub's "Cite this repository" button).
