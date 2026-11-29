@@ -1,10 +1,10 @@
-# Carnivorous plants lose the chloroplast NDH complex repeatedly, irreversibly and at parasite-like rates
+# Carnivory and hemiparasitism converge on rapid loss of chloroplast NDH genes
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24332016.svg)](https://doi.org/10.5281/zenodo.24332016)
 
 Code, data and results for:
 
-> Konhar, R. & Biswal, D. K. Carnivorous plants lose the chloroplast NDH complex repeatedly, irreversibly and at parasite-like rates. Submitted to *Nature Ecology & Evolution* (2026).
+> Konhar, R. & Biswal, D. K. Carnivory and hemiparasitism converge on rapid loss of chloroplast NDH genes. Submitted to *Nature Ecology & Evolution* (2026).
 
 Corresponding author: Devendra Kumar Biswal (devbioinfo@gmail.com), North-Eastern Hill University, Shillong, India.
 
