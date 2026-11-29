@@ -48,6 +48,6 @@ Code: MIT licence (`LICENSE`). Data, results and figures: Creative Commons Attri
 
 Please cite the archived release:
 
-> Konhar, R. & Biswal, D. K. (2026). *Carnivorous plants lose the chloroplast NDH complex repeatedly, irreversibly and at parasite-like rates: code, data and results* (v1.0.1). Zenodo. https://doi.org/10.5281/zenodo.24332016
+> Konhar, R. & Biswal, D. K. (2026). *Carnivory and hemiparasitism converge on rapid loss of chloroplast NDH genes: code, data and results* (v1.0.2). Zenodo. https://doi.org/10.5281/zenodo.24332016
 
 See also `CITATION.cff` (GitHub's "Cite this repository" button).

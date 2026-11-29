@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this code or data, please cite it as below."
-title: "Carnivorous plants lose the chloroplast NDH complex repeatedly, irreversibly and at parasite-like rates: code, data and results"
+title: "Carnivory and hemiparasitism converge on rapid loss of chloroplast NDH genes: code, data and results"
 version: 1.0.2
-date-released: 2026-11-18
+date-released: 2026-11-30
 license: MIT
 doi: 10.5281/zenodo.24332016
 repository-code: "https://github.com/devbioinfo/carnivory-ndh-loss"
